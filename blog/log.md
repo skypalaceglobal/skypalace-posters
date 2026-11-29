@@ -28,3 +28,4 @@
 - 2026-11-26 | UAE Company Legal Forms Explained: Sole Establishment vs LLC vs Branch vs Free Zone Company | Business setup | auto
 - 2026-11-27 | UAE 5-Year Multiple-Entry Tourist Visa: Eligibility, Documents and How to Apply | UAE visit visas | auto
 - 2026-11-28 | UAE Establishment Card (Immigration Card): What It Is, Documents and How to Apply | Business setup | auto
+- 2026-11-29 | UAE Job Seeker Visa: Eligibility, Documents and How to Apply Without a Sponsor | UAE visit visas | auto
