@@ -31,3 +31,4 @@
 - 2026-11-29 | UAE Job Seeker Visa: Eligibility, Documents and How to Apply Without a Sponsor | UAE visit visas | auto
 - 2026-11-30 | Office Space for UAE Company Setup: Flexi Desk vs Virtual Office vs Private Office Explained | Business setup | auto
 - 2026-12-01 | Can You Work on a UAE Visit Visa? Rules, Risks and the Right Visa Options | UAE visit visas | auto
+- 2026-12-02 | How to Choose Business Activities for Your UAE Trade Licence: Simple Guide for Expats | Business setup | auto
