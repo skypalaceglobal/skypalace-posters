@@ -33,3 +33,4 @@
 - 2026-12-01 | Can You Work on a UAE Visit Visa? Rules, Risks and the Right Visa Options | UAE visit visas | auto
 - 2026-12-02 | How to Choose Business Activities for Your UAE Trade Licence: Simple Guide for Expats | Business setup | auto
 - 2026-12-03 | UAE Visa Photo and Passport Requirements: Simple Checklist to Avoid Delays | UAE visit visas | auto
+- 2026-12-04 | How to Start an E-commerce Business in the UAE: Licence Options, Steps and Documents | Business setup | auto
