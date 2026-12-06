@@ -35,3 +35,4 @@
 - 2026-12-03 | UAE Visa Photo and Passport Requirements: Simple Checklist to Avoid Delays | UAE visit visas | auto
 - 2026-12-04 | How to Start an E-commerce Business in the UAE: Licence Options, Steps and Documents | Business setup | auto
 - 2026-12-05 | Abu Dhabi Day Trip from Dubai: Best Places, Travel Options and Tips for First-Timers | Dubai and UAE tourism | auto
+- 2026-12-06 | UAE eVisa for GCC Residents: Eligibility, Documents and How to Apply Online | UAE visit visas | auto
