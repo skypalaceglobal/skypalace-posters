@@ -1,0 +1,93 @@
+<x-dc>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Barlow:wght@600;700;800;900&display=swap');
+.p-root{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Barlow','Inter','Noto Color Emoji',sans-serif;color:#141414;box-sizing:border-box;background:radial-gradient(circle at 50% 42%,#FFF27A 0%,#FFD60A 48%,#F5B800 100%)}
+.p-root *{box-sizing:border-box}
+.bw{font-family:'Bowlby One','Inter',sans-serif;font-weight:400}
+.fit{overflow:hidden}
+.c{display:flex;justify-content:center}
+.e{font-family:'Noto Color Emoji'}
+.tag{position:absolute;left:560px;width:400px;height:78px;background:#FFFFFF;border:4px solid #141414;border-radius:20px;box-shadow:6px 6px 0 #141414;display:flex;align-items:center;padding:0 18px}
+.tn{flex:none;width:44px;height:44px;border-radius:50%;background:#141414;color:#FFD60A;font-size:24px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-right:14px}
+.tt{font-size:36px;font-weight:900;white-space:nowrap}
+</style>
+<div class="p-root">
+  <!-- hazard stripes corners + grid -->
+  <svg style="position:absolute;left:0;top:0" width="1080" height="1350">
+    <defs><pattern id="hz" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="40" fill="#141414"/></pattern>
+    <pattern id="gr" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0 L0 0 0 54" fill="none" stroke="#141414" stroke-width="1" opacity=".07"/></pattern></defs>
+    <rect width="1080" height="1350" fill="url(#gr)"/>
+    <rect x="0" y="0" width="1080" height="18" fill="url(#hz)"/>
+  </svg>
+
+  <div style="position:absolute;left:120px;top:44px;background:#FFFFFF;border-radius:18px;padding:8px 12px;border:3px solid #141414"><img src="/_blob/2c1af597be802623e18d9425346d63b7" style="height:66px;display:block"></div>
+  <div class="fit" style="position:absolute;left:560px;top:58px;width:400px;height:56px;display:flex;justify-content:flex-end"><div style="display:inline-block;font-size:25px;font-weight:900;letter-spacing:1px;line-height:54px;white-space:nowrap;color:#FFD60A;background:#141414;border-radius:999px;padding:0 24px">UNDERRATED BUSINESS <span class="e">👀</span></div></div>
+
+  <div class="fit c" style="position:absolute;left:100px;top:146px;width:880px;height:110px"><div class="bw" style="font-size:80px;line-height:110px;white-space:nowrap">Why is nobody talking</div></div>
+  <div class="fit c" style="position:absolute;left:100px;top:244px;width:880px;height:110px"><div class="bw" style="font-size:80px;line-height:110px;white-space:nowrap">about this? <span class="e">👀</span></div></div>
+
+  <!-- building cutaway -->
+  <svg style="position:absolute;left:110px;top:382px" width="460" height="470">
+    <ellipse cx="220" cy="456" rx="210" ry="12" fill="#141414" opacity=".18"/>
+    <!-- roof -->
+    <path d="M30 120 L220 20 L410 120 Z" fill="#FF5A36" stroke="#141414" stroke-width="6" stroke-linejoin="round"/>
+    <!-- body -->
+    <rect x="50" y="120" width="340" height="330" fill="#FFFFFF" stroke="#141414" stroke-width="6"/>
+    <!-- floors -->
+    <line x1="50" y1="230" x2="390" y2="230" stroke="#141414" stroke-width="6"/>
+    <line x1="50" y1="340" x2="390" y2="340" stroke="#141414" stroke-width="6"/>
+    <!-- columns -->
+    <rect x="60" y="126" width="22" height="318" fill="#BFBFBF" stroke="#141414" stroke-width="3"/>
+    <rect x="358" y="126" width="22" height="318" fill="#BFBFBF" stroke="#141414" stroke-width="3"/>
+    <!-- wall bricks on right lower -->
+    <g stroke="#141414" stroke-width="3" fill="#FFB199">
+      <rect x="230" y="350" width="60" height="28"/><rect x="290" y="350" width="60" height="28"/>
+      <rect x="200" y="378" width="60" height="28"/><rect x="260" y="378" width="60" height="28"/><rect x="320" y="378" width="30" height="28"/>
+      <rect x="230" y="406" width="60" height="28"/><rect x="290" y="406" width="60" height="28"/>
+    </g>
+    <!-- windows -->
+    <g fill="#9FE3FF" stroke="#141414" stroke-width="4">
+      <rect x="110" y="150" width="70" height="56" rx="6"/><rect x="250" y="150" width="70" height="56" rx="6"/>
+      <rect x="110" y="260" width="70" height="56" rx="6"/><rect x="250" y="260" width="70" height="56" rx="6"/>
+    </g>
+    <!-- door -->
+    <rect x="110" y="368" width="64" height="82" rx="6" fill="#141414"/>
+    <!-- floor hatch -->
+    <g stroke="#141414" stroke-width="3"><line x1="82" y1="444" x2="358" y2="444"/></g>
+    <!-- crack fixed with tape -->
+    <path d="M300 236 l14 22 -10 12 16 26" stroke="#141414" stroke-width="4" fill="none"/>
+    <rect x="286" y="262" width="56" height="16" rx="3" fill="#FFD60A" stroke="#141414" stroke-width="3" transform="rotate(-20 314 270)"/>
+    <!-- dashed callout lines -->
+    <g stroke="#141414" stroke-width="4" stroke-dasharray="10 8" fill="none">
+      <path d="M300 72 L460 46"/><path d="M380 180 L460 152"/><path d="M350 392 L460 258"/><path d="M300 444 L460 364"/>
+    </g>
+    <g fill="#141414"><circle cx="300" cy="72" r="8"/><circle cx="380" cy="180" r="8"/><circle cx="350" cy="392" r="8"/><circle cx="300" cy="444" r="8"/></g>
+  </svg>
+
+  <div class="tag" style="top:390px"><div class="tn">1</div><div class="tt">Roofs <span class="e">🏠</span></div></div>
+  <div class="tag" style="top:496px"><div class="tn">2</div><div class="tt">Columns <span class="e">🏛️</span></div></div>
+  <div class="tag" style="top:602px"><div class="tn">3</div><div class="tt">Walls <span class="e">🧱</span></div></div>
+  <div class="tag" style="top:708px"><div class="tn">4</div><div class="tt">Floors <span class="e">🛠️</span></div></div>
+
+  <!-- stat sticker -->
+  <div style="position:absolute;left:400px;top:780px;width:150px;height:150px;border-radius:50%;background:#141414;color:#FFD60A;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-10deg);box-shadow:0 0 0 6px #FFFFFF">
+    <div class="bw" style="font-size:36px;line-height:40px">1,369</div>
+    <div style="font-size:16px;font-weight:900;line-height:19px;text-align:center;color:#FFFFFF">NEW IN DUBAI<br>IN 2026 <span class="e">📈</span></div>
+  </div>
+
+  <div class="fit c" style="position:absolute;left:100px;top:942px;width:880px;height:88px"><div class="bw" style="font-size:64px;line-height:88px;white-space:nowrap">TRADE LICENCE · BUILDING MAINTENANCE</div></div>
+  <div class="fit c" style="position:absolute;left:120px;top:1030px;width:840px;height:60px"><div style="font-size:40px;font-weight:800;line-height:60px;white-space:nowrap">Fix roofs, walls &amp; floors as your own company.</div></div>
+  <div style="position:absolute;left:150px;top:1108px;width:780px;height:90px;background:#141414;border-radius:999px;box-shadow:0 7px 0 rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center">
+    <div class="fit c" style="width:720px;height:72px;align-items:center"><div style="font-size:38px;font-weight:900;white-space:nowrap;color:#FFD60A">WhatsApp us for your maintenance licence</div></div>
+  </div>
+  <div style="position:absolute;left:0;top:1230px;width:1080px;height:120px;background:#141414;padding:10px 120px">
+    <div class="fit c" style="width:840px;height:52px"><div style="font-size:36px;font-weight:800;white-space:nowrap;line-height:52px;color:#FFFFFF">+971 52 792 3915 · +971 58 507 8786 · +971 52 646 2287</div></div>
+    <div class="fit c" style="width:840px;height:44px;margin-top:2px"><div style="font-size:28px;font-weight:700;white-space:nowrap;line-height:44px;color:#FFD60A">www.skypalacetourism.com · info@skypalacetourism.com · @skypalaceglobal</div></div>
+  </div>
+</div>
+<script>
+(function(){
+function fit(){document.querySelectorAll(".fit").forEach(function(w){var c=w.firstElementChild;if(!c)return;var z=1;c.style.zoom=1;while((w.scrollWidth>w.clientWidth+1||w.scrollHeight>w.clientHeight+1)&&z>0.45){z-=0.02;c.style.zoom=z;}});}
+fit();if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){fit();setTimeout(fit,400);});}window.addEventListener("load",function(){setTimeout(fit,100);setTimeout(fit,900);});})();
+</script>
+</x-dc>
