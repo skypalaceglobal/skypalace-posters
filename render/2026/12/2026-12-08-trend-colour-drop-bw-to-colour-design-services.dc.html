@@ -1,0 +1,57 @@
+<x-dc>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,900&family=Space+Grotesk:wght@600;700&display=swap');
+.p-root{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Space Grotesk','Inter','Noto Color Emoji',sans-serif;color:#141414;box-sizing:border-box;background:#FFF4E2}
+.p-root *{box-sizing:border-box}
+.fr{font-family:'Fraunces','Inter',serif;font-style:italic;font-weight:900}
+.fit{overflow:hidden}
+.c{display:flex;justify-content:center}
+.e{font-family:'Noto Color Emoji'}
+.board{position:absolute;left:0;top:0;width:880px;height:470px;background:#FFD6C2}
+</style>
+<div class="p-root">
+  <svg style="position:absolute;left:0;top:0" width="1080" height="1350"><defs><pattern id="dt" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#141414" opacity=".08"/></pattern></defs><rect width="1080" height="1350" fill="url(#dt)"/></svg>
+  <div style="position:absolute;left:120px;top:44px;background:#FFFFFF;border-radius:18px;padding:8px 12px;border:3px solid #141414"><img src="/_blob/2c1af597be802623e18d9425346d63b7" style="height:66px;display:block"></div>
+  <div class="fit" style="position:absolute;left:560px;top:58px;width:400px;height:56px;display:flex;justify-content:flex-end"><div style="display:inline-block;font-size:25px;font-weight:700;letter-spacing:1px;line-height:54px;white-space:nowrap;color:#FFF4E2;background:#141414;border-radius:999px;padding:0 24px">THE COLOUR DROP <span class="e">🎨</span></div></div>
+
+  <div class="fit c" style="position:absolute;left:100px;top:142px;width:880px;height:112px"><div class="fr" style="font-size:96px;line-height:112px;white-space:nowrap">Black &amp; white…</div></div>
+  <div class="fit c" style="position:absolute;left:100px;top:244px;width:880px;height:112px"><div style="white-space:nowrap;line-height:112px"><span class="fr" style="font-size:96px;background:linear-gradient(90deg,#FF2E88,#FF7A1A,#14B8A6);-webkit-background-clip:text;background-clip:text;color:transparent">…to full colour</span> <span class="e" style="font-size:80px">🎨</span></div></div>
+
+  <!-- brand board: grey half + colour half -->
+  <div id="frame" style="position:absolute;left:100px;top:380px;width:880px;height:470px;border:5px solid #141414;border-radius:28px;overflow:hidden;box-shadow:10px 10px 0 #141414;background:#fff">
+    <div id="b1" class="board" style="filter:grayscale(1) contrast(.95);clip-path:polygon(0 0,52% 0,40% 100%,0 100%)"></div>
+    <div id="b2" class="board" style="clip-path:polygon(52% 0,100% 0,100% 100%,40% 100%)"></div>
+    <svg style="position:absolute;left:0;top:0" width="880" height="470"><line x1="457.6" y1="0" x2="352" y2="470" stroke="#141414" stroke-width="7"/></svg>
+    <div style="position:absolute;left:22px;top:20px;background:#141414;color:#fff;font-size:22px;font-weight:700;padding:6px 14px;border-radius:999px">BEFORE</div>
+    <div style="position:absolute;right:22px;top:20px;background:#141414;color:#FFE14D;font-size:22px;font-weight:700;padding:6px 14px;border-radius:999px">AFTER <span class="e">✨</span></div>
+  </div>
+
+  <div class="fit c" style="position:absolute;left:100px;top:892px;width:880px;height:92px"><div style="font-size:66px;font-weight:700;line-height:92px;white-space:nowrap;letter-spacing:-1px">TRADE LICENCE · DESIGN SERVICES</div></div>
+  <div class="fit c" style="position:absolute;left:120px;top:986px;width:840px;height:60px"><div style="font-size:40px;font-weight:600;line-height:60px;white-space:nowrap">Start your own design studio. We set up licence &amp; visa.</div></div>
+  <div style="position:absolute;left:150px;top:1080px;width:780px;height:92px;background:#141414;border-radius:999px;box-shadow:0 7px 0 #FF2E88;display:flex;align-items:center;justify-content:center">
+    <div class="fit c" style="width:720px;height:72px;align-items:center"><div style="font-size:38px;font-weight:700;white-space:nowrap;color:#FFFFFF">WhatsApp us for your design licence</div></div>
+  </div>
+  <div style="position:absolute;left:0;top:1230px;width:1080px;height:120px;background:#141414;padding:10px 120px">
+    <div class="fit c" style="width:840px;height:52px"><div style="font-size:36px;font-weight:700;white-space:nowrap;line-height:52px;color:#FFFFFF">+971 52 792 3915 · +971 58 507 8786 · +971 52 646 2287</div></div>
+    <div class="fit c" style="width:840px;height:44px;margin-top:2px"><div style="font-size:28px;font-weight:600;white-space:nowrap;line-height:44px;color:#FF8FC0">www.skypalacetourism.com · info@skypalacetourism.com · @skypalaceglobal</div></div>
+  </div>
+</div>
+<script>
+(function(){
+var art='<div style="position:absolute;left:60px;top:150px;width:250px;height:150px;background:#fff;border-radius:14px;box-shadow:0 8px 0 rgba(0,0,0,.15);transform:rotate(-8deg);padding:22px">'
++'<div style="width:56px;height:56px;border-radius:50%;background:#FF2E88"></div><div style="margin-top:14px;font:700 26px Space Grotesk,Inter;color:#141414">YOUR STUDIO</div><div style="margin-top:6px;width:150px;height:8px;border-radius:4px;background:#14B8A6"></div></div>'
++'<div style="position:absolute;left:300px;top:110px;width:210px;height:270px;background:#FF7A1A;border-radius:10px 10px 18px 18px;box-shadow:0 8px 0 rgba(0,0,0,.15)">'
++'<div style="position:absolute;left:55px;top:-50px;width:100px;height:80px;border:12px solid #141414;border-bottom:none;border-radius:50px 50px 0 0"></div>'
++'<div style="position:absolute;left:0;top:96px;width:210px;text-align:center;font:900 italic 40px Fraunces,Inter;color:#fff">brand.</div></div>'
++'<div style="position:absolute;left:560px;top:150px;width:130px;height:210px;background:#14B8A6;border-radius:12px 12px 30px 30px;box-shadow:0 8px 0 rgba(0,0,0,.15)">'
++'<div style="position:absolute;left:-10px;top:-24px;width:150px;height:30px;background:#141414;border-radius:10px"></div>'
++'<div style="position:absolute;left:25px;top:70px;width:80px;height:80px;border-radius:50%;background:#FFE14D"></div></div>'
++'<div style="position:absolute;left:720px;top:90px;width:130px;height:260px;background:#141414;border-radius:24px;padding:12px;box-shadow:0 8px 0 rgba(0,0,0,.15)">'
++'<div style="width:106px;height:236px;border-radius:14px;background:linear-gradient(160deg,#FF2E88,#FF7A1A)"><div style="padding:20px 12px;font:700 18px Space Grotesk,Inter;color:#fff">NEW<br>DROP</div></div></div>'
++'<div style="position:absolute;left:70px;top:350px;display:flex;gap:14px">'
++['#FF2E88','#FF7A1A','#FFE14D','#14B8A6','#141414'].map(function(c){return '<div style="width:64px;height:64px;border-radius:50%;background:'+c+';border:4px solid #fff"></div>'}).join('')+'</div>';
+document.getElementById('b1').innerHTML=art;document.getElementById('b2').innerHTML=art;
+function fit(){document.querySelectorAll(".fit").forEach(function(w){var c=w.firstElementChild;if(!c)return;var z=1;c.style.zoom=1;while((w.scrollWidth>w.clientWidth+1||w.scrollHeight>w.clientHeight+1)&&z>0.45){z-=0.02;c.style.zoom=z;}});}
+fit();if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){fit();setTimeout(fit,400);});}window.addEventListener("load",function(){setTimeout(fit,100);setTimeout(fit,900);});})();
+</script>
+</x-dc>
