@@ -38,3 +38,4 @@
 - 2026-12-06 | UAE eVisa for GCC Residents: Eligibility, Documents and How to Apply Online | UAE visit visas | auto
 - 2026-12-07 | 100% Foreign Ownership in UAE Mainland: Rules, Allowed Activities and Setup Steps | Business setup | auto
 - 2026-12-08 | Dubai Winter Holiday Package from India, Pakistan and the Philippines: How to Plan Your Trip | Holiday packages and travel tips | auto
+- 2026-12-09 | How to Cancel a UAE Visit Visa: Unused Entry Permits, Steps and Documents | UAE visit visas | auto
