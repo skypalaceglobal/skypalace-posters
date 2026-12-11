@@ -40,3 +40,4 @@
 - 2026-12-08 | Dubai Winter Holiday Package from India, Pakistan and the Philippines: How to Plan Your Trip | Holiday packages and travel tips | auto
 - 2026-12-09 | How to Cancel a UAE Visit Visa: Unused Entry Permits, Steps and Documents | UAE visit visas | auto
 - 2026-12-10 | UAE Golden Visa for Investors and Entrepreneurs: Eligibility, Documents and How to Apply | Business setup | auto
+- 2026-12-11 | Dubai Shopping Festival 2026-27: Dates, Highlights and Visit Visa Tips for Tourists | Dubai and UAE tourism | auto
