@@ -44,3 +44,4 @@
 - 2026-12-12 | UAE UBO Register for New Companies: Who Is a Beneficial Owner and What You Must File | Business setup | auto
 - 2026-12-13 | UAE Visit Visa Validity Explained: Entry Deadline, Stay Period and When Your Visa Starts | UAE visit visas | auto
 - 2026-12-14 | UAE Company Setup Documents Checklist: What You Need to Start a Business in Dubai and the UAE | Business setup | auto
+- 2026-12-15 | UAE Family Tourist Visa: How Parents and Children Can Apply Together (Documents and Tips) | UAE visit visas | auto
