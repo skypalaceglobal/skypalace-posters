@@ -54,3 +54,4 @@
 - 2026-12-22 | How Long Does a UAE Visit Visa Take? Processing Time, Common Delays and Tips to Avoid Them | UAE visit visas | auto
 - 2026-12-23 | How to Start a General Trading Company in Dubai: Licence, Customs Code and Step-by-Step Setup Guide | Business setup | auto
 - 2026-12-24 | UAE Visit Visa Health Insurance: Is It Mandatory, What It Covers and How to Get It | UAE visit visas | auto
+- 2026-12-25 | How to Start a Consultancy Business in Dubai: Professional Licence, Mainland vs Free Zone and Setup Steps | Business setup | auto
