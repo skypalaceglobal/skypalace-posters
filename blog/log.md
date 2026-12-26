@@ -55,3 +55,4 @@
 - 2026-12-23 | How to Start a General Trading Company in Dubai: Licence, Customs Code and Step-by-Step Setup Guide | Business setup | auto
 - 2026-12-24 | UAE Visit Visa Health Insurance: Is It Mandatory, What It Covers and How to Get It | UAE visit visas | auto
 - 2026-12-25 | How to Start a Consultancy Business in Dubai: Professional Licence, Mainland vs Free Zone and Setup Steps | Business setup | auto
+- 2026-12-26 | UAE Medical Treatment Visa: How Patients and Companions Can Visit Dubai for Treatment (Documents and Steps) | UAE visit visas | auto
