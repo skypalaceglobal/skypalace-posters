@@ -57,3 +57,4 @@
 - 2026-12-25 | How to Start a Consultancy Business in Dubai: Professional Licence, Mainland vs Free Zone and Setup Steps | Business setup | auto
 - 2026-12-26 | UAE Medical Treatment Visa: How Patients and Companions Can Visit Dubai for Treatment (Documents and Steps) | UAE visit visas | auto
 - 2026-12-27 | How to Open a Restaurant or Cafe in Dubai: Trade Licence, Food Safety Approval and Step-by-Step Setup Guide | Business setup | auto
+- 2026-12-28 | UAE Events Visit Visa: How to Visit Dubai for a Conference, Exhibition or Festival (Eligibility, Documents and Steps) | UAE visit visas | auto
